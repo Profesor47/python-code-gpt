@@ -1,0 +1,22 @@
+{
+ "python": "3.13.7",
+ "train": {
+  "files": 492,
+  "bytes": 9350312,
+  "tokens": 2655093,
+  "bytes_per_token": 3.522
+ },
+ "val": {
+  "files": 36,
+  "bytes": 537591,
+  "tokens": 155411,
+  "bytes_per_token": 3.459
+ },
+ "test": {
+  "files": 23,
+  "bytes": 470016,
+  "tokens": 131576,
+  "bytes_per_token": 3.572
+ },
+ "vocab_size": 4096
+}

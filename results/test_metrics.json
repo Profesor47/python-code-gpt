@@ -1,0 +1,224 @@
+{
+ "corpus": {
+  "python": "3.13.7",
+  "train": {
+   "files": 492,
+   "bytes": 9350312,
+   "tokens": 2655093,
+   "bytes_per_token": 3.522
+  },
+  "val": {
+   "files": 36,
+   "bytes": 537591,
+   "tokens": 155411,
+   "bytes_per_token": 3.459
+  },
+  "test": {
+   "files": 23,
+   "bytes": 470016,
+   "tokens": 131576,
+   "bytes_per_token": 3.572
+  },
+  "vocab_size": 4096
+ },
+ "models": {
+  "Kneser-Ney trigram": {
+   "bits_per_byte": 1.549336142320391,
+   "by_category": {
+    "whitespace": {
+     "bits_per_byte": 0.723897046629507,
+     "share_of_bytes": 0.2345572106066054,
+     "share_of_bits": 0.10959227464317717
+    },
+    "keyword": {
+     "bits_per_byte": 0.9023713753513407,
+     "share_of_bytes": 0.04518849639049465,
+     "share_of_bits": 0.026318888796384516
+    },
+    "identifier": {
+     "bits_per_byte": 1.9412466764490366,
+     "share_of_bytes": 0.23578910191081448,
+     "share_of_bits": 0.2954328618073493
+    },
+    "operator": {
+     "bits_per_byte": 2.656183426946079,
+     "share_of_bytes": 0.04573103919286652,
+     "share_of_bits": 0.07840133918207824
+    },
+    "number": {
+     "bits_per_byte": 1.6435418790348528,
+     "share_of_bytes": 0.011206168392520144,
+     "share_of_bits": 0.011887547546034632
+    },
+    "string": {
+     "bits_per_byte": 1.986834198955296,
+     "share_of_bytes": 0.2309445138284586,
+     "share_of_bits": 0.296158106431496
+    },
+    "comment": {
+     "bits_per_byte": 1.4360462815120303,
+     "share_of_bytes": 0.1965834696782402,
+     "share_of_bits": 0.1822089815934802
+    }
+   },
+   "val_bits_per_byte": 1.5238614981920755,
+   "fit_seconds": 1.8451666831970215
+  },
+  "GPT 6x192": {
+   "bits_per_byte": 1.2295089448876675,
+   "by_category": {
+    "whitespace": {
+     "bits_per_byte": 0.41670317585303085,
+     "share_of_bytes": 0.23455571347114543,
+     "share_of_bits": 0.0794952416770174
+    },
+    "keyword": {
+     "bits_per_byte": 0.6558651184424331,
+     "share_of_bytes": 0.04518820796064781,
+     "share_of_bits": 0.024105045749804887
+    },
+    "identifier": {
+     "bits_per_byte": 1.5664818258201292,
+     "share_of_bytes": 0.23579397972817714,
+     "share_of_bits": 0.3004182974168895
+    },
+    "operator": {
+     "bits_per_byte": 1.5445690839520883,
+     "share_of_bytes": 0.04573074730006894,
+     "share_of_bits": 0.057449194460448015
+    },
+    "number": {
+     "bits_per_byte": 0.9473046207263891,
+     "share_of_bytes": 0.011206096865611942,
+     "share_of_bits": 0.008634005783562293
+    },
+    "string": {
+     "bits_per_byte": 1.7460230625746722,
+     "share_of_bytes": 0.23094303975217653,
+     "share_of_bits": 0.32796172425182324
+    },
+    "comment": {
+     "bits_per_byte": 1.2629968670591585,
+     "share_of_bytes": 0.1965822149221722,
+     "share_of_bits": 0.20193649066045433
+    }
+   },
+   "params_non_embedding": 2659200,
+   "params_total": 3494784,
+   "best_step": 3000,
+   "steps": 3000,
+   "tokens_seen": 12288000,
+   "train_minutes": 95.33951255480449,
+   "best_val_bits_per_byte": 1.2236782016662144
+  },
+  "GPT 4x128": {
+   "bits_per_byte": 1.3514106587377508,
+   "by_category": {
+    "whitespace": {
+     "bits_per_byte": 0.47055931164218007,
+     "share_of_bytes": 0.23455571347114543,
+     "share_of_bits": 0.081671973177874
+    },
+    "keyword": {
+     "bits_per_byte": 0.7315398585388889,
+     "share_of_bytes": 0.04518820796064781,
+     "share_of_bits": 0.024461088156603843
+    },
+    "identifier": {
+     "bits_per_byte": 1.7528241572936691,
+     "share_of_bytes": 0.23579397972817714,
+     "share_of_bits": 0.30583256180471413
+    },
+    "operator": {
+     "bits_per_byte": 1.7590806322091945,
+     "share_of_bytes": 0.04573074730006894,
+     "share_of_bits": 0.05952600073995333
+    },
+    "number": {
+     "bits_per_byte": 1.1035182048784273,
+     "share_of_bytes": 0.011206096865611942,
+     "share_of_bits": 0.009150536009819634
+    },
+    "string": {
+     "bits_per_byte": 1.8733885264481591,
+     "share_of_bytes": 0.23094303975217653,
+     "share_of_bits": 0.32014401998197217
+    },
+    "comment": {
+     "bits_per_byte": 1.3695017120285573,
+     "share_of_bytes": 0.1965822149221722,
+     "share_of_bits": 0.19921382012906283
+    }
+   },
+   "params_non_embedding": 788736,
+   "params_total": 1345792,
+   "best_step": 3000,
+   "steps": 3000,
+   "tokens_seen": 12288000,
+   "train_minutes": 70.69695181846619,
+   "best_val_bits_per_byte": 1.3498393343748163
+  }
+ },
+ "compressors": {
+  "gzip (zlib -9)": 1.9650394880174291,
+  "bzip2 -9": 1.6877553104575163,
+  "xz (lzma -9e)": 1.6777641612200436
+ },
+ "completion": {
+  "settings": {
+   "temperature": 0.8,
+   "top_k": 50,
+   "max_new_tokens": 256,
+   "tasks_available": 135,
+   "max_prompt_tokens": 96
+  },
+  "results": {
+   "prompt ending in a newline token": {
+    "GPT 6x192": {
+     "tasks": 135,
+     "finished": 0.9925925925925926,
+     "compiles": 0.0,
+     "mean_new_tokens": 12.748148148148148,
+     "seconds": 7.325345277786255
+    },
+    "GPT 4x128": {
+     "tasks": 135,
+     "finished": 1.0,
+     "compiles": 0.0,
+     "mean_new_tokens": 11.318518518518518,
+     "seconds": 4.065549850463867
+    },
+    "Kneser-Ney trigram": {
+     "tasks": 135,
+     "finished": 1.0,
+     "compiles": 0.0,
+     "mean_new_tokens": 13.940740740740742,
+     "seconds": 2.95527982711792
+    }
+   },
+   "healed prompt": {
+    "GPT 6x192": {
+     "tasks": 135,
+     "finished": 0.7703703703703704,
+     "compiles": 0.4222222222222222,
+     "mean_new_tokens": 102.2074074074074,
+     "seconds": 57.6817626953125
+    },
+    "GPT 4x128": {
+     "tasks": 135,
+     "finished": 0.7185185185185186,
+     "compiles": 0.3037037037037037,
+     "mean_new_tokens": 104.65925925925926,
+     "seconds": 36.17567539215088
+    },
+    "Kneser-Ney trigram": {
+     "tasks": 135,
+     "finished": 0.8148148148148148,
+     "compiles": 0.05185185185185185,
+     "mean_new_tokens": 101.57777777777778,
+     "seconds": 21.533594846725464
+    }
+   }
+  }
+ }
+}

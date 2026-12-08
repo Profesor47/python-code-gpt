@@ -1,0 +1,14 @@
+2,659,200 non-embedding parameters, 3,494,784 in total
+step     0  val 8.3397  (3.478 bits/byte)  0.1 min
+step   250  val 4.7589  (1.985 bits/byte)  8.6 min
+step   500  val 4.1798  (1.743 bits/byte)  17.3 min
+step   750  val 3.8002  (1.585 bits/byte)  27.8 min
+step  1000  val 3.5608  (1.485 bits/byte)  36.8 min
+step  1250  val 3.4159  (1.425 bits/byte)  46.0 min
+step  1500  val 3.2812  (1.369 bits/byte)  54.6 min
+step  1750  val 3.1793  (1.326 bits/byte)  63.1 min
+step  2000  val 3.1029  (1.294 bits/byte)  70.8 min
+step  2250  val 3.0346  (1.266 bits/byte)  76.9 min
+step  2500  val 2.9898  (1.247 bits/byte)  82.9 min
+step  2750  val 2.9549  (1.232 bits/byte)  88.9 min
+step  3000  val 2.9339  (1.224 bits/byte)  95.3 min
